@@ -23,7 +23,7 @@ A **Python Machine Learning project** that recommends movies similar to a given 
 
 ## 💻 How to Run the Project
 
-```bash
+
 git clone https://github.com/ksanjay4829-design/Movie-Recommendation-System.git
 cd Movie-Recommendation-System
 pip install -r requirements.txt
@@ -42,7 +42,8 @@ The Dark Knight
 Interstellar
 Avatar
 Titanic
-📂 Folder Structure
+
+##📂 Folder Structure
 bash
 Copy code
 Movie-Recommendation-System/
@@ -51,7 +52,8 @@ Movie-Recommendation-System/
 ├── movies.csv             # Dataset containing movie details
 ├── requirements.txt       # Required Python libraries
 └── README.md              # Project documentation
-🧰 Tech Stack
+
+##🧰 Tech Stack
 Language: Python
 
 Libraries: Pandas, Scikit-learn
@@ -60,7 +62,7 @@ Algorithm: Cosine Similarity
 
 IDE: Visual Studio Code
 
-🧑‍💻 Author
+##🧑‍💻 Author
 M. Sanjay Kumar
 GitHub: @ksanjay4829-design
 
