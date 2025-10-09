@@ -28,12 +28,40 @@ git clone https://github.com/ksanjay4829-design/Movie-Recommendation-System.git
 cd Movie-Recommendation-System
 pip install -r requirements.txt
 python movie_recommend.py
-  example:
+Example:
+pgsql
+Copy code
 🎬 Welcome to the Movie Recommendation System 🎥
 Enter a movie name: Inception
-output:
+Output:
+
+pgsql
+Copy code
 Top 5 movies similar to 'Inception':
 The Dark Knight
 Interstellar
 Avatar
 Titanic
+📂 Folder Structure
+bash
+Copy code
+Movie-Recommendation-System/
+│
+├── movie_recommend.py     # Main Python program
+├── movies.csv             # Dataset containing movie details
+├── requirements.txt       # Required Python libraries
+└── README.md              # Project documentation
+🧰 Tech Stack
+Language: Python
+
+Libraries: Pandas, Scikit-learn
+
+Algorithm: Cosine Similarity
+
+IDE: Visual Studio Code
+
+🧑‍💻 Author
+M. Sanjay Kumar
+GitHub: @ksanjay4829-design
+
+If you like this project, ⭐ Star this repo to show your support!
