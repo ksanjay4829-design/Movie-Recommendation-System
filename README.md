@@ -1,69 +1,58 @@
 # 🎬 Movie Recommendation System
 
-A **Python Machine Learning project** that recommends movies similar to a given one using **cosine similarity** based on genres, keywords, cast, and director.
+A small content-based movie recommender written in Python. Enter a movie title and it lists similar movies, ranked by cosine similarity of their genres, keywords, cast and director.
 
----
+## How it works
 
-## 🚀 Features
-✅ Recommends top 5 similar movies based on the entered title  
-✅ Uses a simple content-based filtering approach  
-✅ Built with Pandas and Scikit-learn  
-✅ Beginner-friendly and easy to run locally  
+1. Loads movie data from `movies.csv`.
+2. Joins `genres`, `keywords`, `cast` and `director` into one text field per movie.
+3. Turns that text into word-count vectors with `CountVectorizer`.
+4. Scores every pair of movies with cosine similarity.
+5. Prints up to 5 of the closest matches to the title you entered.
 
----
+## Run it
 
-## 🧠 How It Works
-1. Loads movie data from `movies.csv`
-2. Combines important features — `genres`, `keywords`, `cast`, and `director`
-3. Converts text data into numerical vectors using **CountVectorizer**
-4. Calculates similarity between movies using **Cosine Similarity**
-5. Displays the top 5 movies similar to the entered title
-
----
-
-## 💻 How to Run the Project
-
-
+```bash
 git clone https://github.com/ksanjay4829-design/Movie-Recommendation-System.git
 cd Movie-Recommendation-System
 pip install -r requirements.txt
 python movie_recommend.py
-Example:
-pgsql
-Copy code
+```
+
+## Example
+
+```text
 🎬 Welcome to the Movie Recommendation System 🎥
 Enter a movie name: Inception
-Output:
 
-pgsql
-Copy code
 Top 5 movies similar to 'Inception':
-The Dark Knight
+
 Interstellar
+The Dark Knight
 Avatar
 Titanic
+```
 
-##📂 Folder Structure
-bash
-Copy code
-Movie-Recommendation-System/
-│
-├── movie_recommend.py     # Main Python program
-├── movies.csv             # Dataset containing movie details
-├── requirements.txt       # Required Python libraries
-└── README.md              # Project documentation
+The sample dataset has only 5 movies, so you get 4 recommendations. Add rows to `movies.csv` with the same columns to expand it.
 
-##🧰 Tech Stack
-Language: Python
+## Project structure
 
-Libraries: Pandas, Scikit-learn
+```text
+movie_recommend.py   # recommender script
+movies.csv           # sample dataset
+requirements.txt     # dependencies
+```
 
-Algorithm: Cosine Similarity
+## Possible improvements
 
-IDE: Visual Studio Code
+- Use a larger public movie dataset.
+- Try TF-IDF weighting instead of raw word counts.
+- Suggest close matches when a title is misspelled.
 
-##🧑‍💻 Author
-M. Sanjay Kumar
-GitHub: @ksanjay4829-design
+## License
 
-If you like this project, ⭐ Star this repo to show your support!
+See [LICENSE](LICENSE).
+
+## Author
+
+M. Sanjay Kumar ([@ksanjay4829-design](https://github.com/ksanjay4829-design))
